@@ -20,7 +20,6 @@ backend/data/*.sqlite-*
 *.log
 !backend/logs/
 backend/logs/*
-!backend/logs/app.log
 
 # Test coverage reports
 coverage/
